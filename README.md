@@ -6,7 +6,7 @@
 </div>
 
 <p align="center">
-  <img src="assets/landing.png" alt="Tampilan landing page DocuLens" width="100%">
+   <img src="frontend/assets/landing.png" alt="DocuLens landing" width="100" />
 </p>
 
 ## ✨ Fitur
