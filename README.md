@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="frontend/public/doculens-icon.png" alt="DocuLens Logo" width="100" />
   <h1>DocuLens</h1>
@@ -6,7 +7,7 @@
 </div>
 
 <p align="center">
-   <img src="frontend/assets/landing.png" alt="DocuLens landing" width="100" />
+  <img src="frontend/assets/landing.png" alt="DocuLens landing" width="60%" />
 </p>
 
 ## ✨ Fitur
