@@ -140,7 +140,8 @@ def generate_gemini(contents, config):
                         "Gemini request failed: model=%s status=%s latency_ms=%d",
                         model,
                         exc.code,
-                        latency_ms,
+                        latency_ms, 
+                        
                     )
                     raise
 
