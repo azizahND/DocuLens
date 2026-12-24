@@ -1,11 +1,13 @@
+
 <div align="center">
-  <h1>📚 DocuLens</h1>
+  <img src="frontend/public/doculens-icon.png" alt="DocuLens Logo" width="100" />
+  <h1>DocuLens</h1>
   <p><strong>Asisten dokumen AI untuk menemukan jawaban di dalam file Anda.</strong></p>
   <p>Unggah hingga lima dokumen, ajukan pertanyaan, dan pahami isinya tanpa membaca semuanya.</p>
 </div>
 
 <p align="center">
-  <img src="assets/landing.png" alt="Tampilan landing page DocuLens" width="100%">
+  <img src="frontend/assets/landing.png" alt="DocuLens landing" width="60%" />
 </p>
 
 ## ✨ Fitur
